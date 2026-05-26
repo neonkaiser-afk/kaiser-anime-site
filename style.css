@@ -1,0 +1,139 @@
+
+body {
+  background-color: #0f172a;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  margin: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background: #ff4500;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.main-card {
+  background: linear-gradient(135deg, #1e293b, #334155);
+  padding: 40px;
+  border-radius: 24px;
+  border: 1px solid #475569;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #fb923c;
+  margin: 10px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #475569;
+}
+
+.social-btn, .action-btn {
+  display: block;
+  width: 100%;
+  background: #334155;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.action-btn {
+  background: #ff4500;
+}
+
+.social-btn:hover, .action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px #ff4500;
+}
+
+social-btn:hover .fa-tiktok {
+    color: white;
+    text-shadow: -2px -1px 0 #25f4ee, 2px 1px 0 #fe2c55;
+}
+.social-btn:hover .fa-youtube { color: #ff0000; }
+.social-btn:hover .fa-snapchat { color: #fffc00; }
+
+h1 {
+  animation: animeGlow 4s infinite alternate;
+
+  text-shadow:
+    0 0 10px rgba(255,100,0,0.7),
+    0 0 20px rgba(255,0,100,0.6),
+    0 0 40px rgba(140,0,255,0.5);
+}
+
+@keyframes animeGlow {
+
+  0% {
+    color: #ff9500;
+
+    text-shadow:
+      0 0 10px #ff9500,
+      0 0 20px #ff5500,
+      0 0 40px #ff2200;
+  }
+
+  35% {
+    color: #ff3c78;
+
+    text-shadow:
+      0 0 10px #ff3c78,
+      0 0 25px #ff006a,
+      0 0 45px #ff006a;
+  }
+
+  70% {
+    color: #9d4edd;
+
+    text-shadow:
+      0 0 10px #9d4edd,
+      0 0 25px #7b2cbf,
+      0 0 45px #5a189a;
+  }
+
+  100% {
+    color: #ff7b00;
+
+    text-shadow:
+      0 0 10px #ff7b00,
+      0 0 20px #ff3c00,
+      0 0 40px #ff006e;
+  }
+}
+.card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 0 20px rgba(157,78,221,0.3),
+    0 0 35px rgba(255,60,120,0.2),
+    0 0 50px rgba(255,140,0,0.15);
+}
